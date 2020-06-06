@@ -12,22 +12,22 @@ The script here is meant to address that situation.
 
 The Python script processLogMavens.py helps understand session information better by taking in hand history files, looking for player transactions (buying into a table, adding on, leaving a table) and producing summary information about the session. 
 
-`usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-p PASSWORD] [-q] [-r] [file [file ...]]`
+`usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-p PASSWORD] [-q] [-r] [file [file ...]]
 
-`Process Poker Mavens log files and deliver transaction info and player balances.`
+Process Poker Mavens log files and deliver transaction info and player balances.
 
-`positional arguments:`
-  `file                  plain text files of Poker Mavens hand histories to process.`
+positional arguments:
+   file                  plain text files of Poker Mavens hand histories to process.
 
-`optional arguments:`
-  `-h, --help            show this help message and exit`
-  `-c, --csv             Output CSV content.`
-  `-e, --email           Email player results.`
-  `-g FILEGLOB, --glob FILEGLOB`
-                        `Pass a file-matching pattern for pathname expansion. Process each filename matching the`
-                        `expansion.`
-  `-p PASSWORD, --password PASSWORD`
-                        `Password for email account (me0@mydomain.tld)`
-  `-q, --quiet           Run in quiet mode with minimal output.`
-  `-r, --roster          Show roster of players known to the script and exit.`
+optional arguments:
+  -h, --help            show this help message and exit
+  -c, --csv             Output CSV content.
+  -e, --email           Email player results.
+  -g FILEGLOB, --glob FILEGLOB
+                        Pass a file-matching pattern for pathname expansion. Process each filename matching the
+                        expansion.
+  -p PASSWORD, --password PASSWORD
+                        Password for email account (me0@mydomain.tld)
+  -q, --quiet           Run in quiet mode with minimal output.
+  -r, --roster          Show roster of players known to the script and exit.`
 
