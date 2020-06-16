@@ -14,4 +14,12 @@ The Python script processLogMavens.py helps understand session information bette
 
 `usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-p PASSWORD] [-q] [-r] [file [file ...]]`
 
+# External Configuration
 
+Although the python script is completely self-contained, it will look for an INI file for configurable options (mostly related to CSV output and email configuration if using the email option to send player updates).
+
+By default the INI is expected to have a name processLogMavens.ini and be found in the same directory where the script is executed.
+
+A sample INI file is provided. 
+
+In particular, there is a setting for RosterFile which specifies where to find the dictionary of ScreenNames and their corresponding email addresses. This powers the email capability and indicates to the script where to send specific player updates. The Roster file should be in JSON format. A sample roster.json file is provided.
