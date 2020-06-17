@@ -22,4 +22,18 @@ By default the INI is expected to have a name processLogMavens.ini and be found 
 
 A sample INI file is provided. 
 
-In particular, there is a setting for RosterFile which specifies where to find the dictionary of ScreenNames and their corresponding email addresses. This powers the email capability and indicates to the script where to send specific player updates. The Roster file should be in JSON format. A sample roster.json file is provided.
+In particular, there is a setting for **RosterFile** which specifies where to find the dictionary of ScreenNames and their corresponding email addresses. This powers the email capability and indicates to the script where to send specific player updates. The Roster file should be in JSON format. A sample roster.json file is provided.
+
+There is a second setting for **EmailExportFile** that can be used in addition to, or instead of, the JSON roster file. EmailExportFile specifies a plain text file where each line contains a single ScreenName and email in the following format, angle brackets included:
+
+ScreenName <email>
+
+This is the format produced by Poker Mavens when using the "Export > Email with Names" option from the Accounts tab.
+
+The logical order is as follows:
+
+1. The script starts with whatever is configured in the resolvedScreenNames dictionary in the script
+2. If RosterFile is specified, the script overwrites resolvedScreenNames with the JSON contents of the RosterFile
+3. If EmailExportFile is specified, the script reads the file one line at a time, and either replaces the email specified for the ScreenName if it already exists in resolvedScreenNames, or adds a new one
+
+So the EmailExportFile can be used in combination with RosterFile. It is a merge and append system rather than replace.
