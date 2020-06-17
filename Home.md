@@ -22,6 +22,8 @@ By default the INI is expected to have a name processLogMavens.ini and be found 
 
 A sample INI file is provided. 
 
+## Specifying Email Addresses for Players
+
 In particular, there is a setting for **RosterFile** which specifies where to find the dictionary of ScreenNames and their corresponding email addresses. This powers the email capability and indicates to the script where to send specific player updates. The Roster file should be in JSON format. A sample roster.json file is provided.
 
 There is a second setting for **EmailExportFile** that can be used in addition to, or instead of, the JSON roster file. EmailExportFile specifies a plain text file where each line contains a single ScreenName and email in the following format, angle brackets included:
