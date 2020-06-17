@@ -26,7 +26,7 @@ In particular, there is a setting for **RosterFile** which specifies where to fi
 
 There is a second setting for **EmailExportFile** that can be used in addition to, or instead of, the JSON roster file. EmailExportFile specifies a plain text file where each line contains a single ScreenName and email in the following format, angle brackets included:
 
-ScreenName <email>
+ScreenName &lt;email&gt;
 
 This is the format produced by Poker Mavens when using the "Export > Email with Names" option from the Accounts tab.
 
