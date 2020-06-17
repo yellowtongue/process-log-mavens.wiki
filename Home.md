@@ -39,3 +39,5 @@ The logical order is as follows:
 3. If EmailExportFile is specified, the script reads the file one line at a time, and either replaces the email specified for the ScreenName if it already exists in resolvedScreenNames, or adds a new one
 
 So the EmailExportFile can be used in combination with RosterFile. It is a merge and append system rather than replace.
+
+An easy test for what the script knows about email address is to use the --roster or -r switch on the command line. That just outputs the roster with email information and exits.
