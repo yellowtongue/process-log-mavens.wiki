@@ -14,6 +14,14 @@ The Python script processLogMavens.py helps understand session information bette
 
 `usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-p PASSWORD] [-q] [-r] [-s] [file [file ...]]`
 
+# Support for Tournament Results Files
+
+The primary purpose of the script is to process hand history information to summarize transactions. 
+
+Starting with version 0.8 it is possible to also pass in a Tournaments Result file. Noe this NOT the hand history from a tournament, but the TR* file artifact that Poker Mavens produces at the end of the tournament. 
+
+Initial support includes information on buy-in + entry fee, rebuys, and bounties. Not yet supported are entries via ticket, tickets as prizes, or tournament bonus prizes. 
+
 # External Configuration
 
 Although the python script is completely self-contained, it will look for an INI file for configurable options (mostly related to CSV output and email configuration if using the email option to send player updates).
