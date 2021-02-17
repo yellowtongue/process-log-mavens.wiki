@@ -113,4 +113,4 @@ Gives output like:
     CSV content written to gamelog.csv
     CSV balance content written to balances.csv
  
-Note the order of the carious option flags does not matter.
+Note the order of the various option flags does not matter.
