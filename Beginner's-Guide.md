@@ -15,6 +15,10 @@ The processLogMavens.py script is a tool for summarizing player buy-in and win a
 
 You run the processLogMavens.py script from a command line. In Windows, go to the Start menu and type "cmd" to get a command prompt. In MacOS from the Finder go to Applications > Utilities and run "Terminal".
 
+For a general guide on Windows command prompt usage, see this page: [How to use the Windows command line](https://www.computerhope.com/issues/chusedos.htm)
+
+For a general guide on the MacOS Terminal, see this page: [How to use the terminal command line in macOS](https://macpaw.com/how-to/use-terminal-on-mac)
+
 In either OS you will need to know the directory which holds processLogMavens.py and then use the **cd** command to move to that directory.
 
 Tip: On a Windows machine, from the File Explorer window, you can easily open a PowerShell command prompt in your current directory from the File menu at the top of the File Explorer window.
