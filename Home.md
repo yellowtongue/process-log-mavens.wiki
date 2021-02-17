@@ -6,7 +6,7 @@ The PokerMavens software provides administrative functions and hand history info
 
 Moreover, some people may be managing a game hosted on a Poker mavens instance, but without access to back end tools.
 
-The script here is meant to address that situation.
+The script here is meant to address that situation. If you are unfamiliar with using scripts, check the [Beginner's Guide](https://github.com/yellowtongue/process-log-mavens/wiki/Beginner's-Guide) for this script.
 
 # processLogMavens
 
