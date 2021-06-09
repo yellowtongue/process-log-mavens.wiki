@@ -112,5 +112,35 @@ Gives output like:
     Net balance: 0.00
     CSV content written to gamelog.csv
     CSV balance content written to balances.csv
- 
-Note the order of the various option flags does not matter.
+
+### Output Specific Players ### 
+
+If you are only interested in seeing summary information for a specific player or set of players, you can specify that player with a -o or --output-player option. 
+
+If the player is not found and therefore no output is available you will see a note to that effect.
+
+`> python processLogMavens.py "HH2021-02-08 MyRingGame.txt" -o StevieG -o BonnieB`
+
+Gives output like:
+
+    Options read from processLogMavens.ini
+    Files: 1
+    Players: 10
+    Table MyRingGame: Processed hands: 93
+          MyRingGame: Earliest hand: 2021-06-08 21:27:49
+          MyRingGame: Latest hand: 2021-06-08 23:59:14
+
+    Player Notes for StevieG
+    2021-06-08 21:37:25 table MyRingGame hand (49050) initial buy in 40.00
+    2021-06-08 23:06:12 table MyRingGame hand (49101) stood up with 22.00
+    Total IN 40.00
+    Total OUT 22.00
+    StevieG is down 18.00
+
+
+    No output available for specified player: BonnieB
+    Net balance: 0.00
+
+Even though 10 players were found, output was limited to those listed. BonnieB was not found, and so the output included a note to that effect.
+
+NOTE: specifying player for output will restrict the content written to standard out, and email recipients if the email option is used. It has no effect on the CSV output. All players are listed in CSV files produced. 
