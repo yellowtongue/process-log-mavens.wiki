@@ -12,7 +12,7 @@ The script here is meant to address that situation. If you are unfamiliar with u
 
 The Python script processLogMavens.py helps understand session information better by taking in hand history files, looking for player transactions (buying into a table, adding on, leaving a table) and producing summary information about the session. 
 
-`usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-p PASSWORD] [-q] [-r] [-s] [file [file ...]]`
+`usage: processLogMavens.py [-h] [-c] [-e] [-g FILEGLOB] [-o OUTPUTPLAYER] [-p PASSWORD] [-q] [-r] [-s] [file [file ...]]`
 
 # Support for Tournament Results Files
 
